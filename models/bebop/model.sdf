@@ -23,7 +23,7 @@
       <collision name="collision">
         <pose>-0.00424 0.00014 -0.00595 0 0 0</pose>
         <geometry>
-          <box><size>0.316618 0.330564 0.089582</size></box>
+          <box><size>0.2 0.2 0.1</size></box>
         </geometry>
         <max_contacts>10</max_contacts>
         <surface>
